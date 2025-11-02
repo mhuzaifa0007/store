@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #536878; /* Deep Olive Green */
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #92c4d3; /* Bright Orange */
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  margin-bottom: 35px;
+  text-shadow: 0 0 12px rgba(179, 169, 161, 0.705);
+
+}
+.highlight{
+    color: #0e5551c0;
+    font-size: 100px;
+    font-style: oblique;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 20px;
+}
+
+.card {
+  background: #536878; /* Olive dark card */
+  padding: 20px;
+  border-radius: 16px;
+  transition: 0.3s;
+  border: 1px solid #8da2b1;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(4, 92, 255, 0.651);
+  border-color: #06defad8;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.card h3 {
+  margin: 15px 0 6px;
+  font-size: 1.25rem;
+  color: #e48328;
+}
+
+.price {
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.btn {
+  width: 100%;
+  display: block;
+  text-align: center;
+  padding: 12px 0;
+  background: #737e7be5;
+  color: #fff;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e86b00;
+  box-shadow: 0 0 12px rgba(255, 122, 0, 0.7);
+}
